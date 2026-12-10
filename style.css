@@ -2989,7 +2989,7 @@ img {
   color: #6f6670;
   font-size: 14px;
   line-height: 1.7;
-  min-height: 96px;
+  min-height: 120px;
 }
 .variant-label {
   padding: 0 16px;
@@ -3010,7 +3010,7 @@ img {
   min-height: 44px;
 }
 .product-actions {
-  margin-top: auto;
+  margin-top: 0;
   padding: 0 16px;
   display: grid;
   grid-template-columns: 1fr;
