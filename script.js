@@ -10,18 +10,15 @@ document.addEventListener('DOMContentLoaded', () => {
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
   const rupiah = value => new Intl.NumberFormat('id-ID', { style: 'currency', currency: 'IDR', maximumFractionDigits: 0 }).format(value);
-
   // ===================== KONFIGURASI TOKO =====================
   // Nomor WhatsApp harus memakai kode negara, tanpa tanda +, spasi, atau strip.
   const KONTAK_TOKO = {
-    whatsapp: '6285747323537',
+    whatsapp: '6285602963600',
     instagram: 'https://www.instagram.com/nuraneyahijab/',
     shopeeStore: 'https://id.shp.ee/QqDZpe8N'
   };
-
   // Tahun footer.
   $('#currentYear').textContent = new Date().getFullYear();
-
   // ===================== NAVIGASI MOBILE =====================
   const menuToggle = $('#menuToggle');
   const primaryNav = $('#primaryNav');
@@ -36,7 +33,6 @@ document.addEventListener('DOMContentLoaded', () => {
     menuToggle.setAttribute('aria-expanded', 'false');
     menuToggle.setAttribute('aria-label', 'Buka navigasi');
   }));
-
   // ===================== CARI DAN FILTER PRODUK =====================
   const searchToggle = $('#searchToggle');
   const searchPanel = $('#searchPanel');
