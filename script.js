@@ -389,6 +389,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Tautan juga disiapkan pada HTML; konfigurasi di atas menjadi referensi data kontak utama.
   $$('a[href="https://www.instagram.com/nuraneyahijab/"]').forEach(link => link.href = KONTAK_TOKO.instagram);
   $$('a[href="https://id.shp.ee/QqDZpe8N"]').forEach(link => link.href = KONTAK_TOKO.shopeeStore);
+  $$('a[data-social="tiktok"]').forEach(link => link.href = KONTAK_TOKO.tiktok);
 
   // ===================== REVEAL-ON-SCROLL & NAVIGASI AKTIF =====================
   const revealElements = $$('.reveal');
