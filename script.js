@@ -15,6 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const KONTAK_TOKO = {
     whatsapp: '6285602963600',
     instagram: 'https://www.instagram.com/nuraneyahijab/',
+    tiktok: 'https://www.tiktok.com/@nuraneya.hijab?_r=1&_t=ZS-9CHFactMdWb',
     shopeeStore: 'https://id.shp.ee/QqDZpe8N'
   };
   // Tahun footer.
