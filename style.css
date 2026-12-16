@@ -3569,3 +3569,15 @@ img {
 .collection-art .art-label {
   z-index: 2;
 }
+.social-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+  .social-cta-group {
+    justify-content: center;
+  }
+}
