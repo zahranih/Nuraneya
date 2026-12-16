@@ -3581,3 +3581,33 @@ img {
     justify-content: center;
   }
 }
+
+/* INFORMASI UKURAN PRODUK */
+.product-size {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 16px 14px;
+  padding: 10px 12px;
+  background: #f8f1f5;
+  border: 1px solid #eee2e9;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.product-size span {
+  color: #796c76;
+}
+
+.product-size strong {
+  color: #584650;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .product-size {
+    margin: 0 11px 12px;
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+}
