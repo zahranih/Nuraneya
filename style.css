@@ -3611,3 +3611,11 @@ img {
     font-size: 11px;
   }
 }
+/* Hero tanpa maskot */
+.hero-grid {
+  grid-template-columns: 1fr;
+}
+
+.hero-copy {
+  max-width: 750px;
+}
